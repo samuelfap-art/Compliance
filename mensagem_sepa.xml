@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08">
+  <FIToFICstmrCdtTrf>
+    <GrpHdr>
+      <MsgId>MSG-20261128-998877</MsgId>
+      <CreDtTm>2026-11-28T19:30:00Z</CreDtTm>
+      <NbOfTxs>1</NbOfTxs>
+    </GrpHdr>
+    <CdtTrfTxInf>
+      <PmtId>
+        <EndToEndId>E2E-100200300</EndToEndId>
+      </PmtId>
+      <IntrBkSttlmAmt Ccy="EUR">14500.00</IntrBkSttlmAmt>
+      <Dbtr>
+        <Nm>Empresa Exemplo Lda</Nm>
+        <PstlAdr>
+          <Ctry>PT</Ctry>
+        </PstlAdr>
+      </Dbtr>
+      <DbtrAcct>
+        <Id>
+          <IBAN>PT50000201231234567890154</IBAN>
+        </Id>
+      </DbtrAcct>
+      <Cdtr>
+        <Nm>Ivan P. Sokoloff</Nm>
+        <PstlAdr>
+          <Ctry>CY</Ctry>
+        </PstlAdr>
+      </Cdtr>
+      <CdtrAcct>
+        <Id>
+          <IBAN>CY17002001280000001200527600</IBAN>
+        </Id>
+      </CdtrAcct>
+      <RmtInf>
+        <Ustrd>Pagamento Fatura Consultoria 2026</Ustrd>
+      </RmtInf>
+    </CdtTrfTxInf>
+  </FIToFICstmrCdtTrf>
+</Document>
