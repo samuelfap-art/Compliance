@@ -10,7 +10,7 @@
       <PmtId>
         <EndToEndId>E2E-100200300</EndToEndId>
       </PmtId>
-      <IntrBkSttlmAmt Ccy="EUR">14500.00</IntrBkSttlmAmt>
+      <IntrBkSttlmAmt Ccy="EUR">4500.00</IntrBkSttlmAmt>
       <Dbtr>
         <Nm>Empresa Exemplo Lda</Nm>
         <PstlAdr>
@@ -23,7 +23,7 @@
         </Id>
       </DbtrAcct>
       <Cdtr>
-        <Nm>Ivan P. Sokoloff</Nm>
+        <Nm>IVAN PETROVICH SOKOLOV</Nm>
         <PstlAdr>
           <Ctry>CY</Ctry>
         </PstlAdr>
